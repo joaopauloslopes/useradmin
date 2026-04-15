@@ -20,7 +20,7 @@ export default async function Dashboard() {
   );
 
   const { data: { user } } = await supabase.auth.getUser();
-  if (!user) redirect("/");
+  if (!user) redirect("/login");
 
   return (
     <main className="min-h-screen flex items-center justify-center bg-gray-50">
